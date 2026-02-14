@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+:root {
+  --primary-color: #d60000;
+  /* Richer red */
+  --gold: #b8860b;
+  /* Metallic gold */
+  --bg-color: #fff9f9;
+  /* Warm white, not stark */
+  --text-color: #2c0000;
+  --card-bg: #ffffff;
+  --shadow-sm: 0 4px 6px rgba(139, 0, 0, 0.05);
+  --shadow-md: 0 10px 30px rgba(139, 0, 0, 0.08);
+  --shadow-lg: 0 20px 50px rgba(139, 0, 0, 0.12);
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-color);
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+  color: var(--text-color);
+  font-family: 'Times New Roman', Times, serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Playfair Display', 'Times New Roman', serif;
+  font-weight: 700;
+}
+
+#root {
+  width: 100%;
+  max-width: 900px;
+  padding: 2rem;
+  text-align: center;
+}
+
+button {
+  cursor: pointer;
+  font-family: 'Playfair Display', serif;
+  transition: all 0.3s ease;
+  border-radius: 30px;
+  /* Global rounded buttons */
+}
